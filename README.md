@@ -2198,6 +2198,7 @@ _Related: [Booking and Scheduling](#booking-and-scheduling), [Maps and Global Po
 - [rs-short](https://git.42l.fr/42l/rs-short) - Lightweight link shortener written in Rust, with features such as caching, spambot protection and phishing detection. ([Demo](https://s.42l.fr/)) `MPL-2.0` `Rust`
 - [Shlink](https://shlink.io) - URL shortener with REST API and command line interface. Includes official progressive web application and docker images. ([Source Code](https://github.com/getshlink/shlink), [Clients](https://shlink.io/apps)) `MIT` `PHP/Docker`
 - [Simple-URL-Shortener](https://github.com/azlux/Simple-URL-Shortener) - KISS URL shortener, public or private (with account). Minimalist and lightweight. No dependencies. ([Demo](https://u.azlux.fr)) `MIT` `PHP`
+- [Snip](https://snip.studioliveagency.workers.dev) - Edge-hosted URL shortener and click analytics on Cloudflare Workers, with API-key auth, per-plan quotas and Stripe billing built in. Runs at $0/month on the free tier. ([Demo](https://snip.studioliveagency.workers.dev), [Source Code](https://github.com/studioliveagency-dev/snip)) `MIT` `Nodejs`
 - [YOURLS](https://yourls.org/) - Set of PHP scripts that will allow you to run Your Own URL Shortener. Features include password protection, URL customization, bookmarklets, statistics, API, plugins, jsonp. ([Source Code](https://github.com/YOURLS/YOURLS)) `MIT` `PHP`
 
 
